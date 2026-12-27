@@ -1,0 +1,5 @@
+{
+  "version": "0.8.6",
+  "downloadUrl": "https://github.com/USERNAME/egp-evaluation-helper/releases/download/v0.8.6/egp-evaluation-helper-v0.8.6-customer.zip",
+  "notes": "কোম্পানি গণনা (মোট / সম্পন্ন / বাকি); লুপ কোম্পানির নাম ধরে এগোয়, কোনো কোম্পানি বাদ যায় না।"
+}
