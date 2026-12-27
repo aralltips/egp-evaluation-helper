@@ -1,5 +1,5 @@
 {
-  "version": "0.8.10",
-  "downloadUrl": "https://github.com/aralltips/egp-evaluation-helper/releases/download/v0.8.10/egp-evaluation-helper-v0.8.10-customer.zip",
-  "notes": "v0.8.10: সম্পন্ন যাচাই (শুধু পড়া)। Popup-এ শুধু সংখ্যা; কোম্পানির নাম কোথাও দেখানো হয় না।"
+  "version": "0.8.11",
+  "downloadUrl": "https://github.com/aralltips/egp-evaluation-helper/releases/download/v0.8.11/egp-evaluation-helper-v0.8.11-customer.zip",
+  "notes": "v0.8.11: পুরনো সংরক্ষিত বার্তা থেকে নাম সরানো হয়েছে। Popup-এ শুধু সংখ্যা; কোম্পানির নাম কোথাও দেখানো হয় না।"
 }
