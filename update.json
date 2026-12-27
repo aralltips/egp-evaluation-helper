@@ -1,5 +1,5 @@
 {
-  "version": "0.8.8",
-  "downloadUrl": "https://github.com/aralltips/egp-evaluation-helper/releases/download/v0.8.8/egp-evaluation-helper-v0.8.8-customer.zip",
-  "notes": "v0.8.8: সম্পন্ন যাচাই (শুধু পড়া) — প্রতিটি কোম্পানির ফর্ম দেখে সম্পন্ন/বাকি ঠিক হয়। Popup-এ শুধু সংখ্যা দেখায়।"
+  "version": "0.8.9",
+  "downloadUrl": "https://github.com/aralltips/egp-evaluation-helper/releases/download/v0.8.9/egp-evaluation-helper-v0.8.9-customer.zip",
+  "notes": "v0.8.9: সম্পন্ন যাচাই (শুধু পড়া) — ফর্ম দেখে সম্পন্ন/বাকি ঠিক হয়। Popup-এ শুধু সংখ্যা; নাম দেখতে ক্লিক করতে হয়। লুপের বার্তায় কোম্পানির নাম নেই।"
 }
