@@ -11,7 +11,7 @@ Chrome extension — e-GP পোর্টালে Tender Evaluation-এর ক�
 
 ## ইনস্টল
 
-1. [Releases](https://github.com/USERNAME/egp-evaluation-helper/releases) পাতা থেকে সর্বশেষ **`egp-evaluation-helper-vX.Y.Z-customer.zip`** ডাউনলোড করুন।
+1. [Releases](https://github.com/aralltips/egp-evaluation-helper/releases) পাতা থেকে সর্বশেষ **`egp-evaluation-helper-vX.Y.Z-customer.zip`** ডাউনলোড করুন।
 2. ZIP-টি খুলুন (Unzip)। একটি `egp-evaluation-helper` ফোল্ডার পাবেন।
 3. Chrome-এ `chrome://extensions` খুলুন।
 4. উপরের ডানদিকে **Developer mode** চালু করুন।
