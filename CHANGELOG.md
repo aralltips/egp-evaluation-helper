@@ -1,13 +1,14 @@
 # পরিবর্তনের তালিকা
 
 ## 0.8.14 (প্রথম প্রকাশ যাতে এই সব পরিবর্তন আছে)
+- popup-এর সব লেখা ইংরেজিতে (বাংলা শুধু ডিসক্লেইমার পেজে ও কোডের মন্তব্যে)। লাইসেন্সের মেয়াদ-ব্যাজ শিরোনামের প্রস্থে ফিট।
 - সম্পন্ন যাচাই (Analyze): শুধু পড়ে; কোনো Save/Submit হয় না। ফর্মের Evaluation Status দেখে সম্পন্ন/বাকি গণনা।
 - কোম্পানির নাম কোথাও দেখানো হয় না: প্রগতি, থামার বার্তা বা popup-এ শুধু সংখ্যা। "Evaluate লিংক নেই" কোম্পানির শুধু সংখ্যা।
 - জমা থাকা পুরনো বার্তা (নামসহ) popup খোলার সময় পরিষ্কার হয় এবং storage থেকে মুছে যায়।
-- Run a flow লেআউট: Total link / Done / Pending কার্ড, Preliminary / Final ড্রপডাউন, Start flow ও Kill, Analyze ও Contact।
+- Run a flow লেআউট: Total link / Done / Pending কার্ড, Auto / Final ড্রপডাউন, Start flow ও Kill, Analyze ও Contact।
 - Auto মোড ও "আমার তথ্য / সেটিংস" (Export/Import) section popup থেকে সরানো হয়েছে।
 - "এই পেজে extension সক্রিয় নয়" বার্তা সরানো হয়েছে।
-- লুপ প্যানেলের শিরোনাম "Auto Evaluation"; ড্রপডাউনের প্রথম অপশন "Preliminary"।
+- লুপ প্যানেলের শিরোনাম "Auto Evaluation"; ড্রপডাউনের প্রথম অপশন "Auto"।
 - Final তালিকায় Analyze ও মোট/সম্পন্ন/বাকি কার্ড এখন কাজ করে (Finalized Evaluation Status থেকে গণনা, কোনো ফর্ম খোলা হয় না)।
 - Final-এর Evaluate পেজ (EvalTendererLTM) এখন extension-এর কাজের তালিকায় যুক্ত; আগে সেখানে script চলত না বলে Technically Responsive বসত না।
 - Final (Finalize Responsiveness) লুপ: সব ফর্ম Accepted হলে Technically Responsive বসিয়ে Submit; সবশেষ বাকি কোম্পানিতে Submit আপনি নিজে করবেন। আগে থেকে Finalized কোম্পানি এড়িয়ে যায়।
