@@ -1,5 +1,5 @@
 {
-  "version": "0.8.11",
-  "downloadUrl": "https://github.com/aralltips/egp-evaluation-helper/releases/download/v0.8.11/egp-evaluation-helper-v0.8.11-customer.zip",
-  "notes": "v0.8.11: পুরনো সংরক্ষিত বার্তা থেকে নাম সরানো হয়েছে। Popup-এ শুধু সংখ্যা; কোম্পানির নাম কোথাও দেখানো হয় না।"
+  "version": "0.8.14",
+  "downloadUrl": "https://github.com/aralltips/egp-evaluation-helper/releases/download/v0.8.14/egp-evaluation-helper-v0.8.14-customer.zip",
+  "notes": "v0.8.14: Auto মোড ও আমার তথ্য/সেটিংস সরানো হয়েছে; লুপ প্যানেলের শিরোনাম Auto Evaluation। Run a flow লেআউট: Total link / Done / Pending কার্ড, Preliminary/Final ড্রপডাউন, Start flow / Kill, Analyze / Contact। Auto মোডের সুইচ সরানো হয়েছে; সম্পন্ন যাচাইয়ের বাটনের নাম Analyze। পুরনো সংরক্ষিত বার্তা থেকে নাম সরানো হয়েছে। সম্পন্ন যাচাই (শুধু পড়া) — প্রতিটি কোম্পানির ফর্ম দেখে সম্পন্ন/বাকি ঠিক হয়। কোম্পানি গণনা (মোট / সম্পন্ন / বাকি); লুপ নাম ধরে এগোয়, কোনো কোম্পানি বাদ যায় না।"
 }
